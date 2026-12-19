@@ -10,7 +10,7 @@ NEIN 會修改 LINE 的 IPA，讓 iPhone 以副裝置身分登入，並可選擇
 
 ## 支援版本 📦
 
-LINE 26.19.0，需要 iOS 18 以上。只接受已核對的 IPA，其他版本會拒絕處理。
+LINE 26.19.0、26.20.0，需要 iOS 18 以上。只接受已核對的 IPA，其他版本會拒絕處理。
 
 macOS 版請看 [README-macOS.md](README-macOS.md)。
 
