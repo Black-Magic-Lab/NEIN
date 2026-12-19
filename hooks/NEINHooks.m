@@ -28,6 +28,7 @@
 #ifdef NEIN_MULTI_IPHONE_DUO
 #include "NEINIPhoneDuo.m"
 #endif
+#include "NEINThemeRestore.m"
 
 typedef NSURL *(*NEINContainerIMP)(id, SEL, NSString *);
 static NEINContainerIMP NEINOriginalContainer;
@@ -110,6 +111,7 @@ __attribute__((constructor)) static void NEINHooksLoad(void) {
             NEINInstallKeychainCompat();
 #endif
             NEINInstallAdRemovalCompat();
+            NEINInstallThemeRestore();
 #ifdef NEIN_MULTI_REMOVE_ADS
             NEINInstallAdNetworkBlock();
 #endif
