@@ -1,0 +1,211 @@
+{
+  "architecture": "arm64",
+  "build": "2026.1215.1130",
+  "bundle_identifier": "jp.naver.line",
+  "executable_sha256": "60cc2fa90b34adaa15575c4290c7265824816a7c816cc069ba39859bb493ebe0",
+  "home_friends": {
+    "friend_case": 5,
+    "kind": "friend_tab_default_collapsed",
+    "manual_toggle_preserved": true,
+    "patches": [
+      {
+        "file_offset": "0x39a2d88",
+        "original_hex": "e8179f1a",
+        "patched_hex": "08008052"
+      },
+      {
+        "file_offset": "0x39a2da0",
+        "original_hex": "e8179f1a",
+        "patched_hex": "08008052"
+      }
+    ],
+    "state_field": "isSectionExpanded",
+    "view_model": "LineHomeTab.FriendTabViewModel"
+  },
+  "keychain": {
+    "architecture": "arm64",
+    "authentication_sites": [
+      {
+        "class": "NLAuthenticationManager",
+        "operation": "add",
+        "return_offset": "0x3e0a410",
+        "selector": "saveToKeychainData:forQuery:"
+      },
+      {
+        "class": "NLAuthenticationManager",
+        "operation": "add",
+        "return_offset": "0x3e0a444",
+        "selector": "saveToKeychainData:forQuery:"
+      },
+      {
+        "class": "NLAuthenticationManager",
+        "operation": "update",
+        "return_offset": "0x3e0a4b4",
+        "selector": "saveToKeychainData:forQuery:"
+      },
+      {
+        "class": "NLAuthenticationManager",
+        "operation": "copy",
+        "return_offset": "0x3e0a594",
+        "selector": "dataFromKeychainForQuery:errorCode:"
+      },
+      {
+        "class": "NLAuthenticationManager",
+        "operation": "delete",
+        "return_offset": "0x3e0a63c",
+        "selector": "deleteFromKeychainWithQuery:"
+      },
+      {
+        "class": "NLAuthenticationManager",
+        "operation": "delete",
+        "return_offset": "0x3e0a654",
+        "selector": "deleteFromKeychainWithQuery:"
+      }
+    ],
+    "build": "2026.1215.1130",
+    "bundle_identifier": "jp.naver.line",
+    "e2ee_reference_signatures": null,
+    "e2ee_sites": [
+      {
+        "operation": "copy",
+        "return_offset": "0x43b2ab4"
+      },
+      {
+        "operation": "delete",
+        "return_offset": "0x43b30cc"
+      },
+      {
+        "operation": "update",
+        "return_offset": "0x43b2e3c"
+      },
+      {
+        "operation": "add",
+        "return_offset": "0x43b2eac"
+      }
+    ],
+    "executable_sha256": "60cc2fa90b34adaa15575c4290c7265824816a7c816cc069ba39859bb493ebe0",
+    "got": {
+      "address": "0x10c207d70",
+      "file_offset": "0xc207d70",
+      "offset": "0xc207d70",
+      "section_address": "0x10c1d3350",
+      "section_size": "0x42aa0"
+    },
+    "imports": {
+      "add": {
+        "got_address": "0x10c207d70",
+        "stub_address": "0x108e3084c"
+      },
+      "copy": {
+        "got_address": "0x10c207d78",
+        "stub_address": "0x108e30858"
+      },
+      "delete": {
+        "got_address": "0x10c207d80",
+        "stub_address": "0x108e30864"
+      },
+      "update": {
+        "got_address": "0x10c207d88",
+        "stub_address": "0x108e30870"
+      }
+    },
+    "macho_uuid": "7ffd01a7411139a78181e7a320004bfa",
+    "profile_type": "line_keychain",
+    "schema_version": 1,
+    "version": "26.20.0"
+  },
+  "login_patch": {
+    "file_offset": "0x727e0",
+    "instruction": "tbz w0, #0, 0x10007287c",
+    "kind": "secondary_login_entry_branch",
+    "original_hex": "e0040036",
+    "patched_hex": "1f2003d5",
+    "target_address": "0x10007287c",
+    "virtual_address": "0x1000727e0"
+  },
+  "profile_type": "line_patch",
+  "schema_version": 2,
+  "sticker_shop": {
+    "coin_entry": {
+      "additional_sites": [
+        {
+          "callback_address": "0x1002a647c",
+          "file_offset": "0x2a64a4",
+          "original_hex": "60008052",
+          "patched_hex": "00008052"
+        }
+      ],
+      "callback_address": "0x1002a03dc",
+      "enabled_feature": 0,
+      "file_offset": "0x2a03fc",
+      "kind": "coin_entry_uses_sticker_feature",
+      "original_feature": 3,
+      "original_hex": "60008052",
+      "patched_hex": "00008052",
+      "side_effects": [
+        "CanUseCoinFeatureSideEffect",
+        "CanUseLineCoinFeatureSideEffect"
+      ]
+    },
+    "controller": "UniversalFeatureController",
+    "feature": 0,
+    "file_offset": "0x765154",
+    "gate_address": "0x100764d80",
+    "kind": "sticker_shop_feature_gate",
+    "liff_route": {
+      "file_offset": "0x3c27ac",
+      "kind": "sticker_liff_fallback",
+      "liff_id": "1359301715-JKd7Y7j1",
+      "matcher_address": "0x1003c273c",
+      "original_hex": "95000037",
+      "patched_hex": "1f2003d5",
+      "scheme": "LineShopScheme",
+      "theme_liff_id": "1359301715-lw9jxjqV"
+    },
+    "native_routes": {
+      "code_cave": {
+        "address": "0x100007f00",
+        "file_offset": "0x7f00",
+        "original_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "patched_hex": "5500003686ea0e14fd7bbfa9e00313aaade60e94e0000035e00313aafae40e941f24007162000054fd7bc1a87cea0e14fd7bc1a890ea0e14"
+      },
+      "command_resolver_address": "0x1003c1304",
+      "deny_address": "0x1003c2974",
+      "file_offset": "0x3c2918",
+      "guard_address": "0x1003c2918",
+      "kind": "native_sticker_routes",
+      "kind_resolver_address": "0x1003c19c4",
+      "original_hex": "f5020036",
+      "patched_hex": "7a15f117"
+    },
+    "original_hex": "10000000",
+    "patched_hex": "64030000",
+    "selector": "canUseFeature:"
+  },
+  "theme_shop": {
+    "code_cave": {
+      "address": "0x100007f00",
+      "file_offset": "0x7f00",
+      "original_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "patched_hex": "5500003686ea0e14fd7bbfa9e00313aaade60e941f08007140000054e0000035e00313aaf8e40e941f24007162000054fd7bc1a87aea0e14fd7bc1a88eea0e14"
+    },
+    "controller": "UniversalFeatureController",
+    "feature": 1,
+    "file_offset": "0x765158",
+    "gate_address": "0x100764d80",
+    "kind": "theme_shop_feature_gate",
+    "kind_case": 2,
+    "liff_route": {
+      "file_offset": "0x3c27b0",
+      "kind": "theme_liff_fallback",
+      "liff_id": "1359301715-lw9jxjqV",
+      "original_hex": "60000037",
+      "patched_hex": "1f2003d5",
+      "scheme": "LineShopScheme"
+    },
+    "original_hex": "10000000",
+    "patched_hex": "64030000",
+    "selector": "canUseFeature:"
+  },
+  "version": "26.20.0"
+}
